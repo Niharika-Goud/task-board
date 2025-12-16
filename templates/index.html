@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Board</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex justify-center items-center">
+
+  <div class="bg-white p-6 rounded-xl shadow w-full max-w-md">
+    <h1 class="text-2xl font-bold mb-4">📝 Task Board</h1>
+
+    <div class="flex gap-2 mb-4">
+      <input
+        id="taskInput"
+        class="border p-2 flex-1 rounded"
+        placeholder="Enter a task"
+      />
+      <button
+        onclick="addTask()"
+        class="bg-black text-white px-4 rounded"
+      >
+        Add
+      </button>
+    </div>
+
+    <p class="text-sm mb-1">Progress: <span id="progressText">0%</span></p>
+    <div class="w-full bg-gray-200 h-2 rounded mb-3">
+      <div id="progressBar" class="bg-green-500 h-2 rounded w-0"></div>
+    </div>
+
+    <p id="celebration" class="text-green-600 text-center mb-2 hidden">
+      🎉 All tasks completed!
+    </p>
+
+    <ul id="taskList" class="space-y-2"></ul>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
